@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -112,6 +113,9 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submittedOrders: '提出済み注文',
+    submittedOrdersDescription: '補充タブから提出された補充注文',
+    leadTimeDays: '{days}日',
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -125,7 +129,9 @@ export default {
       totalValue: '合計金額',
       status: 'ステータス',
       expectedDelivery: '予定配達日',
-      actualDelivery: '実際の配達日'
+      actualDelivery: '実際の配達日',
+      leadTime: 'リードタイム',
+      totalCost: '合計コスト'
     }
   },
 
@@ -188,6 +194,38 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: '補充',
+    description: '利用可能な予算内で需要予測に基づいた補充購入を計画',
+    budgetTitle: '利用可能な予算',
+    budgetHint: '予算を調整すると推奨が更新されます。不足数の大きい品目から優先されます。',
+    plannedSpend: '計画支出',
+    remainingBudget: '残り予算',
+    itemsSelected: '選択品目数',
+    recommendationsTitle: '推奨補充プラン',
+    placeOrder: '注文する',
+    placingOrder: '注文中...',
+    orderPlaced: '補充注文 {orderNumber} が提出されました - 推定リードタイム {days}日。',
+    viewInOrders: '注文タブで確認する',
+    noRecommendations: '補充は不要です - 現在の在庫が予測需要をすべてカバーしています。',
+    noneWithinBudget: '現在の予算では推奨品目をカバーできません。予算を増やしてプランを表示してください。',
+    withinBudget: '予算内',
+    overBudget: '予算超過',
+    table: {
+      sku: 'SKU',
+      item: '品目',
+      category: 'カテゴリ',
+      currentStock: '現在の在庫',
+      forecastedDemand: '予測需要',
+      orderQuantity: '注文数量',
+      unitCost: '単価',
+      estimatedCost: '推定コスト',
+      trend: 'トレンド',
+      status: 'ステータス'
+    }
+  },
+
   // Filters
   filters: {
     timePeriod: '期間',
@@ -206,7 +244,8 @@ export default {
     backordered: 'バックオーダー',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
-    adequate: '適量'
+    adequate: '適量',
+    submitted: '提出済み'
   },
 
   // Trends

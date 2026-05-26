@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +113,9 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submittedOrders: 'Submitted Orders',
+    submittedOrdersDescription: 'Restocking orders placed from the Restocking tab',
+    leadTimeDays: '{days} days',
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -125,7 +129,9 @@ export default {
       totalValue: 'Total Value',
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
-      actualDelivery: 'Actual Delivery'
+      actualDelivery: 'Actual Delivery',
+      leadTime: 'Lead Time',
+      totalCost: 'Total Cost'
     }
   },
 
@@ -188,6 +194,38 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan restocking purchases from the demand forecast within your available budget',
+    budgetTitle: 'Available Budget',
+    budgetHint: 'Recommendations update as you adjust the budget. Items are prioritized by largest shortfall first.',
+    plannedSpend: 'Planned Spend',
+    remainingBudget: 'Remaining Budget',
+    itemsSelected: 'Items Selected',
+    recommendationsTitle: 'Recommended Restocking Plan',
+    placeOrder: 'Place Order',
+    placingOrder: 'Placing Order...',
+    orderPlaced: 'Restocking order {orderNumber} submitted - estimated lead time {days} days.',
+    viewInOrders: 'View it in the Orders tab',
+    noRecommendations: 'No restocking needed - current stock covers all forecasted demand.',
+    noneWithinBudget: 'The current budget is too low to cover any recommended item. Increase the budget to see a plan.',
+    withinBudget: 'Within Budget',
+    overBudget: 'Over Budget',
+    table: {
+      sku: 'SKU',
+      item: 'Item',
+      category: 'Category',
+      currentStock: 'Current Stock',
+      forecastedDemand: 'Forecasted Demand',
+      orderQuantity: 'Order Qty',
+      unitCost: 'Unit Cost',
+      estimatedCost: 'Estimated Cost',
+      trend: 'Trend',
+      status: 'Status'
+    }
+  },
+
   // Filters
   filters: {
     timePeriod: 'Time Period',
@@ -206,7 +244,8 @@ export default {
     backordered: 'Backordered',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
-    adequate: 'Adequate'
+    adequate: 'Adequate',
+    submitted: 'Submitted'
   },
 
   // Trends
